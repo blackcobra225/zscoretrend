@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin — UGC Minimum Z-Score Trend</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Admin — UGC Minimum Z-Score Trend</h1>
+<p>Visitors, announcement and source files</p>
+</header>
+<main class="admin-wrap">
+<div class="mode-note" id="mode-note">Loading…</div>
+
+<section class="card" id="login-card">
+<h2 id="login-title">Admin login</h2>
+<p class="small" id="login-help"></p>
+<div id="setpin-fields" style="display:none">
+<label for="pin-new">Set Admin PIN (4–6 digits)</label>
+<input id="pin-new" type="password" inputmode="numeric" autocomplete="new-password" maxlength="6">
+<label for="pin-confirm" style="margin-top:10px">Confirm PIN</label>
+<input id="pin-confirm" type="password" inputmode="numeric" autocomplete="new-password" maxlength="6">
+<button class="act wide-btn" id="btn-setpin">Set PIN and open Admin</button>
+</div>
+<div id="login-fields" style="display:none">
+<label for="pin-login">Admin PIN</label>
+<input id="pin-login" type="password" inputmode="numeric" autocomplete="current-password" maxlength="6">
+<button class="act wide-btn" id="btn-login">Login</button>
+</div>
+<div class="gate-err" id="login-err"></div>
+</section>
+
+<div id="dashboard" style="display:none">
+<div class="btnrow" style="margin:0 0 16px">
+<button class="act ghost" id="btn-refresh">Refresh data</button>
+<button class="act ghost" id="btn-logout">Logout</button>
+<a href="index.html"><button class="act ghost" type="button">Open student page</button></a>
+</div>
+
+<div class="stat-grid">
+<div class="stat-box"><b id="st-total">0</b><span>Total visits</span></div>
+<div class="stat-box"><b id="st-unique">0</b><span>Unique visitors (WhatsApp numbers)</span></div>
+<div class="stat-box"><b id="st-repeat">0</b><span>Repeat visitors (2+ visits)</span></div>
+<div class="stat-box"><b id="st-today">0</b><span>Visitors seen today</span></div>
+</div>
+
+<section class="card">
+<h2>Visitors by WhatsApp number</h2>
+<div class="filters" style="margin:12px 0">
+<div><label for="v-search">Search number</label><input id="v-search" inputmode="search" placeholder="+9477…"></div>
+<div><label for="v-sort">Sort</label><select id="v-sort">
+<option value="count">Most visits first</option>
+<option value="last">Recently seen first</option>
+<option value="first">First seen (oldest first)</option>
+<option value="number">Number A–Z</option>
+</select></div>
+</div>
+<div class="table-scroll"><table class="admin">
+<thead><tr><th>WhatsApp number</th><th>Visit count</th><th>First visit</th><th>Last visit</th></tr></thead>
+<tbody id="v-body"></tbody>
+</table></div>
+<p class="small" id="v-empty"></p>
+<div class="btnrow"><button class="act" id="btn-csv">Download visitors CSV</button></div>
+</section>
+
+<section class="card">
+<h2>Announcement for students</h2>
+<p class="small">Shown on the entry screen and at the top of the student page. Leave empty and save to remove it.</p>
+<textarea id="ann-text" placeholder="e.g. New UGC notice: please check the official UGC website."></textarea>
+<div class="btnrow">
+<button class="act" id="btn-ann-save">Save announcement</button>
+<button class="act ghost" id="btn-ann-clear">Clear announcement</button>
+</div>
+<p class="small" id="ann-msg"></p>
+</section>
+
+<section class="card">
+<h2>Source files</h2>
+<p class="small">Current source files used for the student data. Uploading a new file here does <b>not</b> change student cutoff data automatically — new data must be checked and verified first, then data/data.json updated.</p>
+<div id="src-list"></div>
+<h3>Upload new / modified source file</h3>
+<input type="file" id="src-file">
+<div class="btnrow"><button class="act" id="btn-upload">Upload file</button></div>
+<p class="small" id="src-msg"></p>
+<h3>Uploaded files</h3>
+<div id="upload-list"></div>
+</section>
+
+<section class="card">
+<h2>Recommended / suggested options for Admin</h2>
+<ul class="note" style="line-height:1.7;margin:8px 0;padding-left:20px">
+<li><b>Before sharing the student link:</b> set your Admin PIN first (the first person to set it becomes Admin) and test entry from another phone.</li>
+<li><b>Connect Google Sheets backend</b> (see GOOGLE-SHEETS-SETUP.txt) so visitor numbers from all students come to one place. Without it, counts stay on each device only.</li>
+<li><b>When UGC releases a new table or handbook:</b> upload the new source file here, then get the data checked cell-by-cell before updating data/data.json. Never edit cutoffs by guess.</li>
+<li><b>Check Uni-Codes each year:</b> a few Uni-Codes changed between 2024/2025 and 2025/2026; verify codes against the latest handbook before students apply.</li>
+<li><b>Use the announcement</b> for important dates/notices, and always tell students to confirm on official UGC notices.</li>
+<li><b>Export visitors CSV</b> regularly as your backup of student WhatsApp numbers.</li>
+<li><b>Keep the Google Sheet private</b> — it contains student WhatsApp numbers. Do not share the Admin link publicly.</li>
+<li><b>Remind students:</b> past minimum Z-scores do not guarantee selection; eligibility in the handbook must also be met.</li>
+</ul>
+</section>
+</div>
+</main>
+<footer>UGC Minimum Z-Score Trend — Admin</footer>
+<script src="js/admin.js"></script>
+</body>
+</html>

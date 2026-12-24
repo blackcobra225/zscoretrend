@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UGC Minimum Z-Score Trend 2021/2022–2025/2026</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="gate"><div class="gate-card">
+<div class="langbar" id="gate-lang">
+<button data-glang="en">English</button><button data-glang="ta">தமிழ்</button><button data-glang="si">සිංහල</button>
+</div>
+<h1 id="gate-title"></h1>
+<p id="gate-sub"></p>
+<div id="gate-announce"></div>
+<label id="gate-label" for="gate-wa"></label>
+<input id="gate-wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="07X XXX XXXX">
+<div class="gate-err" id="gate-err"></div>
+<button class="act wide-btn" id="gate-enter"></button>
+<p class="gate-note" id="gate-note"></p>
+</div></div>
+<header>
+<h1 id="t-title"></h1><p id="t-sub"></p>
+<div class="langbar" id="langbar">
+<button data-lang="en">English</button><button data-lang="ta">தமிழ்</button><button data-lang="si">සිංහල</button>
+</div>
+</header>
+<main>
+<div id="announce"></div>
+<div class="warn" id="t-warn"></div>
+<section class="card filters-card">
+<div class="filters">
+<div><label id="l-unicode"></label><input id="f-unicode" inputmode="search" placeholder="001A"></div>
+<div><label id="l-course"></label><select id="f-course"></select></div>
+<div><label id="l-uni"></label><select id="f-uni"></select></div>
+<div><label id="l-district"></label><select id="f-district"></select></div>
+<div><label id="l-search"></label><input id="f-search" inputmode="search"></div>
+<div><label id="l-type"></label><select id="f-type"><option value=""></option><option value="merit"></option><option value="aptitude"></option></select></div>
+<div><label id="l-stream"></label><select id="f-stream"></select></div>
+<div><label id="l-myz"></label><input id="f-myz" type="number" step="0.0001" placeholder="1.5000"></div>
+<div><label id="l-sort"></label><select id="f-sort">
+<option value="code"></option><option value="high"></option><option value="low"></option><option value="rise"></option><option value="fall"></option>
+</select></div>
+</div>
+<div class="btnrow">
+<button class="act ghost" id="b-reset"></button>
+</div>
+<div class="toolbar">
+<label class="tgl"><input type="checkbox" id="f-zonly"> <span id="l-zonly"></span></label>
+<label class="tgl"><input type="checkbox" id="f-favonly"> <span id="l-favonly"></span></label>
+</div>
+<p class="small" id="count"></p>
+</section>
+<div class="grid">
+<section class="card" id="listcard"><h3 id="t-results" style="margin-top:0"></h3>
+<div class="toolbar" id="viewbar"><button data-view="table" id="v-table"></button><button data-view="cards" id="v-cards"></button></div>
+<div class="toolbar" id="recent"></div><div id="list"></div>
+<button class="act ghost" id="loadmore"></button></section>
+<section class="card" id="detail"></section>
+</div>
+<section class="card" id="cmpsection"></section>
+<section class="card" id="changedsection"></section>
+<section class="card" id="unisection"></section>
+<section class="card" id="prefsection"></section>
+<section class="card" id="newsection"></section>
+<section class="card" id="guidesection"></section>
+<section class="card"><h3 id="t-sources" style="margin-top:0"></h3><div class="note" id="sources"></div></section>
+</main>
+<footer id="t-footer"></footer><button id="topbtn" title="Top">↑</button>
+<script src="js/app.js"></script>
+</body>
+</html>
