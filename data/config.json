@@ -1,0 +1,36 @@
+{
+  "googleSheetsWebAppUrl": "https://script.google.com/macros/s/AKfycbyL5ugOr7r_a_43PxAVWCVSEBcti5v_ooKYuDWlWS2LzgEMDRXZFRNg3JqyIEs1L_SIOg/exec",
+  "announcement": "",
+  "sourceFiles": [
+    {
+      "year": "2025/2026",
+      "name": "UGC minimum Z-score table 2025/2026 (Final, after re-scrutiny)",
+      "file": "COP_2025_2026-ENGLISH_Final.pdf"
+    },
+    {
+      "year": "2024/2025",
+      "name": "UGC minimum Z-score table 2024/2025 (Final, after re-scrutiny)",
+      "file": "COP_2024_2025-ENGLISH_Final.pdf"
+    },
+    {
+      "year": "2023/2024",
+      "name": "UGC minimum Z-score table 2023/2024 (after re-scrutiny)",
+      "file": "COP_2023_2024-ENGLISH_AR_A4.pdf"
+    },
+    {
+      "year": "2022/2023",
+      "name": "UGC minimum Z-score table 2022/2023 (after re-scrutiny) with corrected page",
+      "file": "COP_2022_2023-ENGLISH_AR_A4.pdf + COP_2022_2023-ENGLISH_AR_5TH_PAGE.pdf"
+    },
+    {
+      "year": "2021/2022",
+      "name": "UGC minimum Z-score table 2021/2022 AR FINAL (after re-scrutiny, 23/02/2023)",
+      "file": "COP_2021_2022-ENGLISH_AR_FINAL_A4.pdf"
+    },
+    {
+      "year": "2025/2026",
+      "name": "UGC Student Handbook, Academic Year 2025/2026 (English, Tamil, Sinhala)",
+      "file": "student_handbook_english / tamil / sinhala 2025/2026"
+    }
+  ]
+}
