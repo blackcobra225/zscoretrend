@@ -3,9 +3,9 @@
 let CONFIG={googleSheetsWebAppUrl:'',announcement:''};
 window.__ANNOUNCEMENT__='';
 const GATE_I18N={
-en:{title:'UGC Minimum Z-Score Trend',sub:'Enter your WhatsApp number to open the 5-year minimum Z-score trend page.',label:'WhatsApp number',enter:'Enter',note:'Your WhatsApp number is saved only to count visitors and repeat visits. Please enter your own number.',err:'Please enter a valid WhatsApp number, e.g. 0771234567.',loading:'Loading…',sync:'Loading… Syncing data',loadErr:'Data could not load. Check internet and reload.',local:'Visitor counting is saved on this device only for now.'},
-ta:{title:'UGC குறைந்தபட்ச Z-புள்ளி போக்கு',sub:'5 ஆண்டு குறைந்தபட்ச Z-புள்ளி போக்குப் பக்கத்தைத் திறக்க உங்கள் WhatsApp எண்ணை உள்ளிடவும்.',label:'WhatsApp எண்',enter:'உள்ளே செல்',note:'பார்வையாளர்களையும் மீண்டும் வரும் வருகைகளையும் எண்ண மட்டுமே உங்கள் WhatsApp எண் சேமிக்கப்படுகிறது. உங்கள் சொந்த எண்ணை உள்ளிடவும்.',err:'சரியான WhatsApp எண்ணை உள்ளிடவும், எ.கா. 0771234567.',loading:'ஏற்றுகிறது…',sync:'ஏற்றுகிறது… தரவு ஒத்திசைக்கப்படுகிறது',loadErr:'தரவை ஏற்ற முடியவில்லை. இணையத்தைச் சரிபார்த்து மீண்டும் ஏற்றவும்.',local:'பார்வையாளர் எண்ணிக்கை தற்போது இந்தச் சாதனத்தில் மட்டுமே சேமிக்கப்படும்.'},
-si:{title:'UGC අවම Z-ලකුණු ප්‍රවණතාව',sub:'වසර 5ක අවම Z-ලකුණු ප්‍රවණතා පිටුව විවෘත කිරීමට ඔබේ WhatsApp අංකය ඇතුළත් කරන්න.',label:'WhatsApp අංකය',enter:'ඇතුළු වන්න',note:'අමුත්තන් සහ නැවත පැමිණීම් ගණන් කිරීමට පමණක් ඔබේ WhatsApp අංකය සුරකිනු ලැබේ. ඔබේම අංකය ඇතුළත් කරන්න.',err:'වලංගු WhatsApp අංකයක් ඇතුළත් කරන්න, උදා. 0771234567.',loading:'පූරණය වෙමින්…',sync:'පූරණය වෙමින්… දත්ත සමමුහුර්ත වෙමින්',loadErr:'දත්ත පූරණය කළ නොහැකි විය. අන්තර්ජාලය පරීක්ෂා කර නැවත පූරණය කරන්න.',local:'අමුත්තන් ගණන් කිරීම දැනට මෙම උපාංගයේ පමණක් සුරැකේ.'}};
+en:{title:'UGC Minimum Z-Score Trend',sub:'Enter your WhatsApp number to open the 5-year minimum Z-score trend page.',label:'WhatsApp number',enter:'Enter',note:'Your WhatsApp number is saved only to count visitors and repeat visits. Please enter your own number.',err:'Please enter a valid WhatsApp number, e.g. 0771234567.',loading:'Loading…',sync:'Loading… Syncing data',loadErr:'Data could not load. Check internet and reload.',local:'Visitor counting is saved on this device only for now.',continueAs:'Continue as',another:'Use another number'},
+ta:{title:'UGC குறைந்தபட்ச Z-புள்ளி போக்கு',sub:'5 ஆண்டு குறைந்தபட்ச Z-புள்ளி போக்குப் பக்கத்தைத் திறக்க உங்கள் WhatsApp எண்ணை உள்ளிடவும்.',label:'WhatsApp எண்',enter:'உள்ளே செல்',note:'பார்வையாளர்களையும் மீண்டும் வரும் வருகைகளையும் எண்ண மட்டுமே உங்கள் WhatsApp எண் சேமிக்கப்படுகிறது. உங்கள் சொந்த எண்ணை உள்ளிடவும்.',err:'சரியான WhatsApp எண்ணை உள்ளிடவும், எ.கா. 0771234567.',loading:'ஏற்றுகிறது…',sync:'ஏற்றுகிறது… தரவு ஒத்திசைக்கப்படுகிறது',loadErr:'தரவை ஏற்ற முடியவில்லை. இணையத்தைச் சரிபார்த்து மீண்டும் ஏற்றவும்.',local:'பார்வையாளர் எண்ணிக்கை தற்போது இந்தச் சாதனத்தில் மட்டுமே சேமிக்கப்படும்.',continueAs:'இந்த எண்ணுடன் தொடரவும்',another:'வேறு எண்ணைப் பயன்படுத்தவும்'},
+si:{title:'UGC අවම Z-ලකුණු ප්‍රවණතාව',sub:'වසර 5ක අවම Z-ලකුණු ප්‍රවණතා පිටුව විවෘත කිරීමට ඔබේ WhatsApp අංකය ඇතුළත් කරන්න.',label:'WhatsApp අංකය',enter:'ඇතුළු වන්න',note:'අමුත්තන් සහ නැවත පැමිණීම් ගණන් කිරීමට පමණක් ඔබේ WhatsApp අංකය සුරකිනු ලැබේ. ඔබේම අංකය ඇතුළත් කරන්න.',err:'වලංගු WhatsApp අංකයක් ඇතුළත් කරන්න, උදා. 0771234567.',loading:'පූරණය වෙමින්…',sync:'පූරණය වෙමින්… දත්ත සමමුහුර්ත වෙමින්',loadErr:'දත්ත පූරණය කළ නොහැකි විය. අන්තර්ජාලය පරීක්ෂා කර නැවත පූරණය කරන්න.',local:'අමුත්තන් ගණන් කිරීම දැනට මෙම උපාංගයේ පමණක් සුරැකේ.',continueAs:'මෙම අංකයෙන් ඉදිරියට යන්න',another:'වෙනත් අංකයක් භාවිත කරන්න'}};
 let gateLang='en';try{gateLang=localStorage.getItem('ugc-gate-lang')||'en'}catch(e){}
 if(!GATE_I18N[gateLang])gateLang='en';
 /* sync spinner overlay (injected, no extra markup needed) */
@@ -16,6 +16,13 @@ syncOverlay.innerHTML='<div class="sync-card"><div class="sync-ring"></div><div 
 document.body.appendChild(syncOverlay);
 function showSync(){syncCount++;document.getElementById('sync-text').textContent=GATE_I18N[gateLang].sync;syncOverlay.classList.add('on');}
 function hideSync(){syncCount=Math.max(0,syncCount-1);if(!syncCount)syncOverlay.classList.remove('on');}
+/* small non-blocking syncing chip: page stays usable while backend syncs */
+const syncChip=document.createElement('div');syncChip.className='sync-chip';syncChip.id='sync-chip';
+syncChip.innerHTML='<span class="sync-chip-ring"></span><span id="sync-chip-text"></span>';
+document.body.appendChild(syncChip);
+let chipCount=0;
+function showChip(){chipCount++;document.getElementById('sync-chip-text').textContent=GATE_I18N[gateLang].sync;syncChip.classList.add('on');}
+function hideChip(){chipCount=Math.max(0,chipCount-1);if(!chipCount)syncChip.classList.remove('on');}
 function gateText(){const t=GATE_I18N[gateLang];
  document.getElementById('gate-title').textContent=t.title;
  document.getElementById('gate-sub').textContent=t.sub;
@@ -23,7 +30,17 @@ function gateText(){const t=GATE_I18N[gateLang];
  document.getElementById('gate-enter').textContent=t.enter;
  document.getElementById('gate-note').textContent=t.note+(CONFIG.googleSheetsWebAppUrl?'':' '+t.local);
  const st=document.getElementById('sync-text');if(st)st.textContent=t.sync;
- document.querySelectorAll('#gate-lang button').forEach(b=>b.classList.toggle('on',b.dataset.glang===gateLang));}
+ document.querySelectorAll('#gate-lang button').forEach(b=>b.classList.toggle('on',b.dataset.glang===gateLang));
+ renderGateMode();}
+let gateManual=false;
+function savedNumber(){try{return normaliseWhatsApp(localStorage.getItem('ugc-whatsapp')||'')}catch(e){return null}}
+function renderGateMode(){const saved=savedNumber();const t=GATE_I18N[gateLang];
+ const wrap=document.getElementById('gate-continue-wrap'),man=document.getElementById('gate-manual');
+ if(!wrap||!man)return;
+ if(saved&&!gateManual){wrap.style.display='block';man.style.display='none';
+  document.getElementById('gate-continue').textContent=t.continueAs+' '+saved;
+  document.getElementById('gate-another').textContent=t.another;}
+ else{wrap.style.display='none';man.style.display='block';}}
 function normaliseWhatsApp(raw){let s=String(raw||'').replace(/[\s\-()]/g,'');
  if(/^07\d{8}$/.test(s))return '+94'+s.slice(1);
  if(/^94\d{9}$/.test(s))return '+'+s;
@@ -32,13 +49,31 @@ function normaliseWhatsApp(raw){let s=String(raw||'').replace(/[\s\-()]/g,'');
 function backendPost(payload){return fetch(CONFIG.googleSheetsWebAppUrl,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)}).then(r=>r.json());}
 function recordVisitLocal(num){try{const k='ugc-visitors';const m=JSON.parse(localStorage.getItem(k)||'{}');const now=new Date().toISOString();
  if(m[num]){m[num].count++;m[num].last=now}else m[num]={count:1,first:now,last:now};
- localStorage.setItem(k,JSON.stringify(m));}catch(e){}}
+ localStorage.setItem(k,JSON.stringify(m));
+ const log=JSON.parse(localStorage.getItem('ugc-visit-log')||'[]');
+ log.push({whatsapp:num,ts:now});localStorage.setItem('ugc-visit-log',JSON.stringify(log.slice(-2000)));}catch(e){}}
 function recordVisit(num){let done=false;try{done=sessionStorage.getItem('ugc-visit-recorded')===num}catch(e){}
  if(done)return Promise.resolve();try{sessionStorage.setItem('ugc-visit-recorded',num)}catch(e){}
  if(CONFIG.googleSheetsWebAppUrl){return backendPost({action:'recordVisit',whatsapp:num}).catch(()=>recordVisitLocal(num));}
  recordVisitLocal(num);return Promise.resolve();}
 function showGateAnnouncement(){const a=window.__ANNOUNCEMENT__;const el=document.getElementById('gate-announce');
  if(a){el.textContent=a;el.style.display='block'}else el.style.display='none';}
+let annExpiryTimer=null;
+function setAnnouncement(a,expiry){expiry=expiry||'';
+ if(expiry&&Date.now()>Date.parse(expiry))a='';
+ window.__ANNOUNCEMENT__=a||'';window.__ANNOUNCEMENT_EXPIRY__=expiry;
+ try{localStorage.setItem('ugc-announcement-cache-v2',JSON.stringify({text:window.__ANNOUNCEMENT__,expiry:expiry}))}catch(e){}
+ showGateAnnouncement();
+ try{document.dispatchEvent(new CustomEvent('ugc-announcement',{detail:window.__ANNOUNCEMENT__}))}catch(e){}
+ if(annExpiryTimer)clearTimeout(annExpiryTimer);
+ if(window.__ANNOUNCEMENT__&&expiry){const ms=Date.parse(expiry)-Date.now();
+  if(ms>0&&ms<2147483647)annExpiryTimer=setTimeout(()=>setAnnouncement('',expiry),ms+500);}}
+function refreshAnnouncement(){if(!CONFIG.googleSheetsWebAppUrl)return Promise.resolve();
+ return fetch(CONFIG.googleSheetsWebAppUrl+'?action=announcement').then(r=>r.json())
+  .then(r=>{if(r&&r.ok&&typeof r.announcement==='string')setAnnouncement(r.announcement,r.announcementExpiry||'');})
+  .catch(()=>{});}
+function warmBackend(){if(!CONFIG.googleSheetsWebAppUrl)return;
+ fetch(CONFIG.googleSheetsWebAppUrl+'?action=ping').catch(()=>{});}
 let appStarted=false;
 function enterApp(num){try{localStorage.setItem('ugc-whatsapp',num)}catch(e){}
  document.getElementById('gate').style.display='none';
@@ -46,31 +81,43 @@ function enterApp(num){try{localStorage.setItem('ugc-whatsapp',num)}catch(e){}
 document.addEventListener('click',e=>{
  const gb=e.target.closest('[data-glang]');
  if(gb){gateLang=gb.dataset.glang;try{localStorage.setItem('ugc-gate-lang',gateLang)}catch(err){}gateText();return}
+ if(e.target.id==='gate-another'){gateManual=true;renderGateMode();
+  document.getElementById('gate-wa').value='';document.getElementById('gate-wa').focus();return}
+ if(e.target.id==='gate-continue'){const saved=savedNumber();
+  if(saved)enterWith(saved,document.getElementById('gate-continue'));return}
  if(e.target.id==='gate-enter'){
   const num=normaliseWhatsApp(document.getElementById('gate-wa').value);
   if(!num){document.getElementById('gate-err').textContent=GATE_I18N[gateLang].err;return}
-  document.getElementById('gate-err').textContent='';
-  const btn=document.getElementById('gate-enter');
-  if(btn.disabled)return;
-  btn.disabled=true;btn.classList.add('btn-busy');btn.textContent=GATE_I18N[gateLang].loading;
-  showSync();
-  dataReady.then(()=>recordVisit(num)).then(()=>enterApp(num))
-   .catch(()=>{document.getElementById('gate-err').textContent=GATE_I18N[gateLang].loadErr;})
-   .finally(()=>{hideSync();btn.disabled=false;btn.classList.remove('btn-busy');gateText();});
+  enterWith(num,document.getElementById('gate-enter'));
  }});
+function enterWith(num,btn){
+  document.getElementById('gate-err').textContent='';
+  if(btn.disabled)return;
+  btn.disabled=true;btn.classList.add('btn-busy');
+  const label=btn.textContent;btn.textContent=GATE_I18N[gateLang].loading;
+  /* Enter as soon as local data is ready; spreadsheet sync runs in
+     background with a small chip so students never wait on Apps Script. */
+  dataReady.then(()=>{enterApp(num);
+    showChip();
+    Promise.allSettled([recordVisit(num),refreshAnnouncement()]).finally(()=>hideChip());
+   })
+   .catch(()=>{document.getElementById('gate-err').textContent=GATE_I18N[gateLang].loadErr;})
+   .finally(()=>{btn.disabled=false;btn.classList.remove('btn-busy');btn.textContent=label;gateText();});
+}
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='gate-wa')document.getElementById('gate-enter').click();});
 try{const saved=localStorage.getItem('ugc-whatsapp');if(saved)document.getElementById('gate-wa').value=saved;}catch(e){}
 const dataReady=(async()=>{showSync();
- try{CONFIG=await (await fetch('data/config.json')).json();}catch(e){}
- window.__ANNOUNCEMENT__=CONFIG.announcement||'';
- try{const local=localStorage.getItem('ugc-announcement');if(local)window.__ANNOUNCEMENT__=local;}catch(e){}
- gateText();
- if(CONFIG.googleSheetsWebAppUrl){
-  try{const r=await (await fetch(CONFIG.googleSheetsWebAppUrl+'?action=announcement')).json();
-   if(r&&r.ok&&typeof r.announcement==='string'){window.__ANNOUNCEMENT__=r.announcement;showGateAnnouncement();}}catch(e){}
- }
+ /* cached announcement shows instantly */
+ try{const cached=JSON.parse(localStorage.getItem('ugc-announcement-cache-v2')||'null');
+  if(cached&&!(cached.expiry&&Date.now()>Date.parse(cached.expiry))){
+   window.__ANNOUNCEMENT__=cached.text||'';window.__ANNOUNCEMENT_EXPIRY__=cached.expiry||'';}}catch(e){}
  showGateAnnouncement();
- window.__DATA__=await (await fetch('data/data.json')).json();
+ const configP=fetch('data/config.json').then(r=>r.json()).then(c=>{CONFIG=c;gateText();
+   if(!window.__ANNOUNCEMENT__&&CONFIG.announcement)setAnnouncement(CONFIG.announcement);
+   warmBackend();refreshAnnouncement();}).catch(()=>{});
+ const dataP=fetch('data/data.json').then(r=>r.json()).then(d=>{window.__DATA__=d;});
+ await Promise.all([configP,dataP]);
+ if(!window.__DATA__)throw new Error('data load failed');
 })().finally(()=>hideSync());
 gateText();
 
@@ -250,6 +297,7 @@ function applyText(){
 }
 
 function renderAnnounce(){const el=$('announce');if(ANNOUNCEMENT){el.textContent=ANNOUNCEMENT;el.style.display='block'}else el.style.display='none'}
+document.addEventListener('ugc-announcement',e=>{ANNOUNCEMENT=e.detail||'';renderAnnounce();});
 function doFilter(){
  const q=$('f-unicode').value.trim().toUpperCase(),c=$('f-course').value,u=$('f-uni').value,sort=$('f-sort').value;
  const sq=$('f-search').value.trim().toLowerCase(),tp=$('f-type').value,myz=parseFloat($('f-myz').value);
